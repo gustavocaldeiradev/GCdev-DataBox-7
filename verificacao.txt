@@ -1,0 +1,15 @@
+STL/base_teto.stl 200.0 200.0 4.0 0 1
+STL/direita3.stl 200.0 105.0 4.0 0 1
+STL/direita4.stl 200.0 140.0 4.0 0 1
+STL/divisoria3.stl 105.0 200.0 14.0 0 1
+STL/divisoria4.stl 140.0 200.0 14.0 0 1
+STL/esquerda3.stl 105.0 200.0 14.0 0 1
+STL/esquerda4.stl 140.0 200.0 14.0 0 1
+STL/frente_inf.stl 200.0 126.5 4.0 0 1
+STL/frente_sup.stl 200.0 126.5 4.0 0 1
+STL/gaveta.stl 110.8 155.0 29.0 0 1
+STL/grelha.stl 140.0 140.0 3.0 0 1
+STL/suporte.stl 108.0 164.0 4.0 0 1
+STL/teste.stl 70.0 35.0 14.0 0 1
+STL/tras_inf.stl 200.0 126.5 4.0 0 1
+STL/tras_sup.stl 200.0 126.5 4.0 0 1

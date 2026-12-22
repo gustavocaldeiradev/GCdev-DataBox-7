@@ -1,0 +1,22 @@
+GCdev DataBox 7 | V1 • protótipo de bancada
+L × A × P = 200 × 253 × 264 mm sem pés, fichas ou cabeças de parafuso.
+Abrir DataBox.scad no OpenSCAD e premir F5. p=0 mostra o interior, p=15 a caixa fechada. As ventoinhas são volumes de referência. Os STL estão em mm. O modelo usa painéis planos e grelhas de barras. Sem logótipo, LED, ímanes ou engates automáticos.
+
+01   Ensaio antes da série
+Imprimir 2 × teste e 1 × gaveta. PETG, camada 0,2 mm, 4 perímetros e 30% de enchimento como ponto de partida. Confirmar pontes no puxador. A maior peça tem 200 × 200 mm sem margem para aba. Colocar as amostras em espelho, calhas para dentro, faces internas das paredes a 112 mm. Verificar a frente da gaveta e o deslizamento. Folga lateral de 0,6 mm por lado. Para ajustar, editar folga e exportar p=8. Testar depois com as calhas completas antes de repetir as restantes seis gavetas.
+
+02   Discos
+Interior da gaveta 104,8 × 150 mm. Reservar altura máxima de 26 mm para o disco. Ranhuras longitudinais com centros separados 94 ou 60 mm. Centrar a unidade com fichas para trás. Verificar a furação real antes de apertar. Para 2,5" posicionar junto à traseira. Usar apenas parafusos com rosca e penetração indicadas pelo fabricante do disco. Nas pistas exteriores as cabeças têm de ficar à face inferior para passar nas calhas. Rebaixar à medida se sobrar espessura suficiente ou adaptar a gaveta. Verificar que as cabeças interiores passam sobre o disco inferior. Não há backplane nem travas. Desligar a alimentação e soltar os cabos atrás antes de retirar uma gaveta.
+
+03   Estrutura • uma unidade de cada STL salvo indicação
+Imprimir base_teto duas vezes, grelha duas vezes e gaveta sete vezes no total. teste é opcional. Montar primeiro a seco. Coordenadas medidas da esquerda para a direita olhando de frente. Base em baixo. Sobre a base assentar esquerda4 (x 0–5), divisoria4 (117–122) e direita4 (196–200). Calhas para dentro, rasgos da divisória atrás. Sobre cada painel colocar o correspondente 3, depois o teto. As juntas ficam a 144 mm do fundo. Conservar esquadria e distância entre calhas em toda a altura.
+A estrutura prevê união por colagem com adesivo compatível com o filamento, sem encaixes estruturais. Reforçar as juntas com chapas externas ou cantoneiras à medida, sem invadir as calhas. Manter a lateral direita desmontável com fita de fecho reutilizável nas bordas ou cantoneiras aparafusadas. Ferragens, reforços e adesivos não incluídos no CAD. Ensaiar a carga progressivamente com pesos inertes antes de usar discos. Não empilhar nem transportar carregada.
+
+04   Eletrónica
+O suporte vertical ranhurado fica de pé sobre a base, x 136–140, a 14 mm da frente. Usar cantoneiras e espaçadores isolantes à medida. Montar primeiro o conjunto riser/controladora fora da caixa e conferir posição dos furos, dissipador e cabos. Há 56 mm entre a face direita do suporte e a tampa. A placa ranhurada é genérica. Pode exigir nova furação e apoio adicional para o riser. Encaminhar SATA e alimentação pelas janelas atrás das calhas. Há 45 mm livres atrás das gavetas. Saída traseira de 38 × 32 mm para cabos. Fonte externa. Confirmar compatibilidade elétrica, arranque dos sete discos e ligação PCIe antes de ligar. O cabo do riser destina-se ao adaptador PCIe correspondente.
+
+05   Painéis
+Juntar frente_inf e frente_sup pelos semicírculos e repetir com tras_inf e tras_sup. Montar em cada face uma ventoinha exterior 140 × 140 × 25 mm com grelha por fora. Quatro furos de 4,6 mm em quadrado de 124,5 mm por face. Confirmar medidas nas ventoinhas. Usar parafusos passantes M4 de comprimento adequado (aprox. 40 mm), anilhas e porcas se a moldura permitir. Evitar saliências internas no percurso das gavetas. Unir as metades também nas margens exteriores com talas. Fixar os conjuntos ao corpo com fechos externos removíveis a adaptar, sem colar a frente. Entrada frontal e extração traseira. Confirmar temperaturas dos sete discos, sobretudo nos extremos, e do controlador durante ensaio em carga.
+
+06   Validação digital
+verificacao.txt apresenta nome, X Y Z em mm, número de arestas abertas ou não manifold e número de regiões ligadas. validar.py requer vtk e regrava os STL em binário na origem. Não foram feitos ensaios físicos nem simulação térmica ou estrutural.
